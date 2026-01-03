@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Poreddy Sucharitha | Portfolio</title>
+
+  <!-- Bootstrap & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #0a0a0a;
+      color: #f1f1f1;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    nav {
+      background: rgba(0, 0, 0, 0.85);
+      backdrop-filter: blur(8px);
+    }
+    nav a {
+      color: #f1f1f1 !important;
+      margin-right: 20px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #00b4d8 !important;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding: 120px 20px 80px;
+      background: radial-gradient(circle at top, #121212, #000);
+    }
+    header img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 3px solid #00b4d8;
+      object-fit: cover;
+      margin-bottom: 25px;
+      box-shadow: 0 0 20px #00b4d8;
+    }
+    header h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      color: #00b4d8;
+    }
+    header p {
+      font-size: 1.2rem;
+      color: #ccc;
+    }
+    header .btn {
+      border: 1px solid #00b4d8;
+      color: #00b4d8;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+    header .btn:hover {
+      background: #00b4d8;
+      color: #000;
+    }
+
+    /* Section */
+    section {
+      padding: 80px 0;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      font-weight: 600;
+      color: #00b4d8;
+      margin-bottom: 50px;
+      position: relative;
+    }
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 3px;
+      background: #00b4d8;
+      margin: 10px auto 0;
+      border-radius: 10px;
+    }
+
+    /* Skills */
+    .skills .badge {
+      background: #1a1a1a;
+      color: #00b4d8;
+      font-size: 1rem;
+      margin: 6px;
+      padding: 10px 15px;
+      border-radius: 30px;
+      border: 1px solid #00b4d8;
+      transition: 0.3s;
+    }
+    .skills .badge:hover {
+      background: #00b4d8;
+      color: #000;
+      transform: scale(1.05);
+    }
+
+    /* Cards */
+    .card {
+      background: #111;
+      color: #eee;
+      border: 1px solid #222;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+      transition: 0.4s;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 25px #00b4d8;
+    }
+    .card h5 { color: #00b4d8; }
+
+    /* Contact */
+    #contact a {
+      color: #00b4d8;
+      text-decoration: none;
+    }
+    #contact a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      background: #000;
+      color: #888;
+      text-align: center;
+      padding: 25px 0;
+      font-size: 0.95rem;
+    }
+    footer a { color: #00b4d8; }
+
+    /* Animation */
+    [data-animate] {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease;
+    }
+    [data-animate].visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Poreddy Sucharitha</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="about">
+    <img src="image/My passport photo.jpg" alt="Profile Photo">
+    <h1>POREDDY SUCHARITHA</h1>
+    <p>UI/UX-Inspired Full Stack Developer | Java & Python | AI Enthusiast</p>
+    <a href="mailto:poreddysucharitha@gmail.com" class="btn btn-outline-info">Contact Me</a>
+  </header>
+
+  <!-- Skills -->
+  <section id="skills" class="skills" data-animate>
+    <div class="container">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="d-flex flex-wrap justify-content-center">
+        <span class="badge">Python</span>
+        <span class="badge">C</span>
+        <span class="badge">PyTorch</span>
+        <span class="badge">HTML</span>
+        <span class="badge">CSS</span>
+        <span class="badge">UI/UX Design</span>
+        <span class="badge">User Research</span>
+        <span class="badge">User Interface</span>
+        <span class="badge">User Experience</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" data-animate>
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card p-4">
+            <h5>Generative AI Multi-Task Framework</h5>
+            <p>Built a BERT-based joint model for NER and text classification using multitask learning and Flask API deployment.</p>
+            <p><strong>Tech:</strong> Python, PyTorch, Flask</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4">
+            <h5>1STOP Python Project</h5>
+            <p>Implemented sentiment analysis and CNN-based pet face recognition with improved accuracy.</p>
+            <p><strong>Tech:</strong> Python, Keras, OpenCV</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4">
+            <h5>Quiz App</h5>
+            <p>Built a responsive Quiz App featuring dynamic question management and smooth user experience.</p>
+            <p><strong>Tech:</strong> HTML, CSS, JS</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4">
+            <h5>Pet Connect App</h5>
+            <p>Designed a user-friendly mobile application that connects pet owners, caregivers, and adoption centers. The design focuses on simplifying pet care services while ensuring safety, trust, and an emotional connection.</p>
+            <p><strong>Tech:</strong> Figma</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4">
+            <h5>Hostel Maintenance Management App</h5>
+            <p>Designed a mobile application to help hostel residents quickly raise complaints, track maintenance status, and communicate with wardens. Focused on creating an efficient and clean interface for fast issue reporting.</p>
+            <p><strong>Tech:</strong> Figma</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-black" data-animate>
+    <div class="container text-center">
+      <h2 class="section-title">Get in Touch</h2>
+      <p> Jammalamadugu, Andhra Pradesh, India</p>
+      <p> <a href="mailto:poreddysucharitha@gmail.com">poreddysucharitha@gmail.com</a></p>
+      <p> <a href="https://www.linkedin.com/in/sucharitha-poreddy-a852292a7/" target="_blank">LinkedIn Profile</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Poreddy Sucharitha | Designed with  in India</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Fade-in animation
+    const elements = document.querySelectorAll('[data-animate]');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.3 });
+    elements.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
+    
+    
+    
